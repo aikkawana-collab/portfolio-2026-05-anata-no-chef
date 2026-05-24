@@ -1,0 +1,21 @@
+
+# TAISUN Agent（シンボリックリンク・設定ファイル）
+.claude/
+.mcp.json
+.env
+.env.local
+.env.*.local
+
+# Node / Vite / Vercel
+node_modules/
+dist/
+.vercel/
+*.log
+
+# OS
+.DS_Store
+
+# TAISUN Agent 作業ファイル
+.agent-trace/
+.workflow_state.json
+.vercel
